@@ -1,15 +1,17 @@
 #include <stdio.h>
-#include ? ? ?
+#include <math.h>
 
 int main()
 {
-    // declare variables<-- These are comments, you can remove them if you want to
+    double x,y,u,v;
+    double d;
+    printf("add meg az első pont koordinátáit: ");
+    scanf("%lf,%lf",&x,&y);
+    printf("add meg a második pont koordinátáit: ");
+    scanf("%lf,%lf",&u,&v);
+    d =sqrt((u-x)*(u-x)+(v-y)*(v-y));
+    printf("%.2lf\n",d);
 
-    // get user input
-
-    // calculate the length
-
-    // print the result
-
+    //printf("%d,%d,%d,%d\n",x,y,u,v);
     return 0;
 }

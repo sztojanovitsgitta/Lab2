@@ -3,15 +3,20 @@
 
 int main()
 {
-    // declare variables
+    float a,b,c,d,x,y;
+    printf("add meg az a, b, c értékét: ");
+    scanf("%f,%f,%f",&a,&b,&c);
+    d=(b*b)-(4*a*c);
+    if (d<0){
+        printf("nincs megoldás\n");
+    }
+    else {
+        x=(-b+sqrt(d))/(2*a);
+        y=(-b-sqrt(d))/(2*a);
+        printf("a megoldások: %.2f,%.2f\n",x,y);
+    }
+    
 
-    // get user input
-
-    /* calculate the discriminant   <-- this is a comment for multiple lines
-     the discriminant is: b² - 4ac
-    */
-
-    // according to the value of the discriminant, calculate the roots and print the results
 
     return 0;
 }
